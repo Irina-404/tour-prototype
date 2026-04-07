@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Приватні тури по Вінниччині — індивідуальний маршрут для родини, команди, іноземних гостей. Складемо маршрут під ваш запит.">
+  <title>Приватні тури — Відкрий Вінниччину</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="private-tours">
+
+<!-- ═══ HEADER ════════════════════════════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo">
+      <span class="logo-name">Відкрий Вінниччину</span>
+      <span class="logo-sub">Discover Vinnychchyna</span>
+    </a>
+    <nav class="header-nav" aria-label="Основна навігація">
+      <ul data-nav-list>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="excursions.html">Екскурсії</a></li>
+        <li><a href="private-tours.html" aria-current="page">Приватні тури</a></li>
+        <li><a href="about-region.html">Про регіон</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher" role="group" aria-label="Вибір мови">
+        <button class="lang-btn is-active" data-lang="uk">UA</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="#inquiry-form" class="btn btn-primary btn-sm header-cta" data-uk="Замовити тур" data-en="Request a tour">Замовити тур</a>
+      <button class="burger-btn" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" role="dialog" aria-label="Мобільне меню">
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu-panel">
+    <nav><ul data-nav-list>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="excursions.html">Екскурсії</a></li>
+      <li><a href="private-tours.html">Приватні тури</a></li>
+      <li><a href="about-region.html">Про регіон</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contacts.html">Контакти</a></li>
+    </ul></nav>
+    <div class="mobile-menu-cta"><a href="#inquiry-form" class="btn btn-primary" style="width:100%;justify-content:center" data-uk="Замовити тур" data-en="Request a tour">Замовити тур</a></div>
+  </div>
+</div>
+
+<!-- ═══ PAGE HERO ═════════════════════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <a href="index.html" data-uk="Головна" data-en="Home">Головна</a>
+        <span class="breadcrumb-sep">›</span>
+        <span data-uk="Приватні тури" data-en="Private tours">Приватні тури</span>
+      </nav>
+      <h1 data-uk="Приватні тури по Вінниччині" data-en="Private tours across Vinnychchyna">Приватні тури по Вінниччині</h1>
+      <p data-uk="Маршрут, який будується під вас: вашу групу, ваш темп і ваш запит. Від родинного виїзду до корпоративного досвіду." data-en="A route built around you: your group, your pace, and your request. From a family outing to a corporate experience.">
+        Маршрут, який будується під вас: вашу групу, вашу темп і ваш запит. Від родинного виїзду до корпоративного досвіду.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ VALUE PROPOSITION ═════════════════════════════════════════════════════ -->
+<section class="bg-surface">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr;gap:48px;align-items:center" class="private-split">
+      <div>
+        <p class="section-eyebrow" data-uk="Чому приватний формат" data-en="Why the private format">Чому приватний формат</p>
+        <h2 class="section-title" data-uk="Тур, який підходить саме вам" data-en="A tour that fits exactly you">Тур, який підходить саме вам</h2>
+        <p style="color:var(--color-text-soft);margin-bottom:20px;font-size:1.0625rem" data-uk="Групові тури чудові, але не завжди підходять за темпом, мовою або форматом. У приватному турі ви самі визначаєте, де зупинитися, скільки часу провести в кожній точці, яку мову обрати." data-en="Group tours are great, but they don't always fit in terms of pace, language, or format. In a private tour, you decide where to stop, how long to spend at each spot, and which language to use.">
+          Групові тури чудові, але не завжди підходять за темпом, мовою або форматом. У приватному турі ви самі визначаєте, де зупинитися, скільки часу провести в кожній точці, яку мову обрати.
+        </p>
+        <div style="display:flex;flex-direction:column;gap:14px">
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Маршрут під ваші побажання" data-en="Route built to your wishes">Маршрут під ваші побажання</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Ваш темп, ваші зупинки" data-en="Your pace, your stops">Ваш темп, ваші зупинки</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Будь-яка мова супроводу: укр, eng, рос" data-en="Any guide language: Ukrainian, English, Russian">Будь-яка мова супроводу: укр, eng, рос</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Підтвердження протягом декількох годин" data-en="Confirmation within a few hours">Підтвердження протягом декількох годин</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Гнучка дата та час початку" data-en="Flexible date and start time">Гнучка дата та час початку</span>
+          </div>
+        </div>
+      </div>
+      <div class="reveal">
+        <img src="https://picsum.photos/seed/private-tour-group/800/600" alt="Приватний тур по Поділлю" loading="lazy" width="800" height="600" style="border-radius:var(--radius-lg);width:100%;object-fit:cover;aspect-ratio:4/3">
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width:1024px) {
+    .private-split { grid-template-columns: 1fr 1fr !important; }
+  }
+</style>
+
+<!-- ═══ USE CASES ══════════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="use-cases-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Для кого це" data-en="Who it's for">Для кого це</p>
+      <h2 class="section-title" id="use-cases-title" data-uk="Ваш формат приватного туру" data-en="Your private tour format">Ваш формат приватного туру</h2>
+      <p class="section-text" data-uk="Приватні тури підходять для дуже різних ситуацій і груп." data-en="Private tours work for many different situations and groups.">
+        Приватні тури підходять для дуже різних ситуацій і груп.
+      </p>
+    </div>
+    <div class="use-case-grid">
+      <div class="use-case-card reveal">
+        <div class="use-case-icon">👨‍👩‍👧‍👦</div>
+        <div class="use-case-title" data-uk="Родина або друзі" data-en="Family or friends">Родина або друзі</div>
+        <p class="use-case-text" data-uk="Ідеально для сімейних виїздів, поїздок з дітьми або поїздок у компанії друзів, де кожен хоче своє." data-en="Ideal for family outings, trips with children, or group travel where everyone has different preferences.">
+          Ідеально для сімейних виїздів, поїздок з дітьми або поїздок у компанії друзів, де кожен хоче своє.
+        </p>
+      </div>
+      <div class="use-case-card reveal" data-delay="80">
+        <div class="use-case-icon">💼</div>
+        <div class="use-case-title" data-uk="Корпоративний тімбілдинг" data-en="Corporate team-building">Корпоративний тімбілдинг</div>
+        <p class="use-case-text" data-uk="Маршрут, який поєднує пізнавальне та командне. Зупинки, гастрономічні дегустації, спільний досвід — усе в одному форматі." data-en="A route that combines the educational and the collaborative. Stops, food tastings, shared experience — all in one format.">
+          Маршрут, який поєднує пізнавальне та командне. Зупинки, гастрономічні дегустації, спільний досвід — усе в одному форматі.
+        </p>
+      </div>
+      <div class="use-case-card reveal" data-delay="160">
+        <div class="use-case-icon">🌍</div>
+        <div class="use-case-title" data-uk="Іноземні гості" data-en="Foreign guests">Іноземні гості</div>
+        <p class="use-case-text" data-uk="Супровід англійською або іншою мовою, адаптований темп і контекст, який зрозумілий людині без знання регіону." data-en="Guiding in English or another language, an adapted pace, and context accessible to someone unfamiliar with the region.">
+          Супровід англійською або іншою мовою, адаптований темп і контекст, який зрозумілий людині без знання регіону.
+        </p>
+      </div>
+      <div class="use-case-card reveal" data-delay="240">
+        <div class="use-case-icon">🎓</div>
+        <div class="use-case-title" data-uk="Шкільні та освітні групи" data-en="School and educational groups">Шкільні та освітні групи</div>
+        <p class="use-case-text" data-uk="Програма, адаптована за віком і форматом. Живо, без нудьги, з акцентом на те, що справді цікаво школярам." data-en="A programme adapted by age and format. Engaging, without boredom, with a focus on what genuinely interests students.">
+          Програма, адаптована за віком і форматом. Живо, без нудьги, з акцентом на те, що справді цікаво школярам.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CUSTOM ROUTE EXAMPLES ═════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="examples-title">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow" data-uk="Приклади маршрутів" data-en="Route examples">Приклади маршрутів</p>
+      <h2 class="section-title" id="examples-title" data-uk="З чого будуємо маршрут" data-en="What routes are built from">З чого будуємо маршрут</h2>
+    </div>
+    <div class="grid-3">
+      <div class="tour-card reveal">
+        <div class="tour-card-img">
+          <img src="https://picsum.photos/seed/private-vinnytsia/800/600" alt="Вінниця приватно" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge" data-uk="Міський тур" data-en="City tour">Міський тур</span></div>
+        </div>
+        <div class="tour-card-body">
+          <h3 class="tour-card-title" data-uk="Вінниця у вашому темпі" data-en="Vinnytsia at your own pace">Вінниця у вашому темпі</h3>
+          <p class="tour-card-excerpt" data-uk="Центр міста, набережна, фонтан — обираєте точки й темп самостійно." data-en="City center, embankment, fountain — you choose the stops and pace.">
+            Центр міста, набережна, фонтан — обираєте точки й темп самостійно.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">1 800<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="#inquiry-form" class="btn btn-secondary btn-sm" data-uk="Запитати" data-en="Inquire">Запитати</a>
+          </div>
+        </div>
+      </div>
+      <div class="tour-card reveal" data-delay="120">
+        <div class="tour-card-img">
+          <img src="https://picsum.photos/seed/private-estates/800/600" alt="Садиби приватно" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge badge-warm" data-uk="Виїзд на природу" data-en="Nature trip">Виїзд на природу</span></div>
+        </div>
+        <div class="tour-card-body">
+          <h3 class="tour-card-title" data-uk="Маршрут по садибах і замках" data-en="Route through estates and castles">Маршрут по садибах і замках</h3>
+          <p class="tour-card-excerpt" data-uk="Повний день, до 3 об'єктів, обід у садибі, фото й атмосфера Поділля." data-en="A full day, up to 3 sites, lunch at an estate, photos, and the Podillia atmosphere.">
+            Повний день, до 3 об'єктів, обід у садибі, фото й атмосфера Поділля.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">3 500<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="#inquiry-form" class="btn btn-secondary btn-sm" data-uk="Запитати" data-en="Inquire">Запитати</a>
+          </div>
+        </div>
+      </div>
+      <div class="tour-card reveal" data-delay="240">
+        <div class="tour-card-img">
+          <img src="https://picsum.photos/seed/private-gastro/800/600" alt="Гастро приватно" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge" data-uk="Гастро-досвід" data-en="Gastro experience">Гастро-досвід</span></div>
+        </div>
+        <div class="tour-card-body">
+          <h3 class="tour-card-title" data-uk="Приватний гастро-день" data-en="Private gastro day">Приватний гастро-день</h3>
+          <p class="tour-card-excerpt" data-uk="Виноробня, сирна майстерня, фермерський ринок — маршрут для справжніх гурманів." data-en="Winery, cheese workshop, farmer's market — a route for real food lovers.">
+            Виноробня, сирна майстерня, фермерський ринок — маршрут для справжніх гурманів.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">4 200<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="#inquiry-form" class="btn btn-secondary btn-sm" data-uk="Запитати" data-en="Inquire">Запитати</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROCESS ═══════════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Як це відбувається" data-en="How it works">Як це відбувається</p>
+      <h2 class="section-title" id="process-title" data-uk="Від запиту до маршруту" data-en="From request to route">Від запиту до маршруту</h2>
+    </div>
+    <div class="grid-4" style="max-width:960px;margin-inline:auto">
+      <div class="step-card reveal">
+        <div class="step-number">1</div>
+        <h3 class="step-title" data-uk="Надсилаєте запит" data-en="Send a request">Надсилаєте запит</h3>
+        <p class="step-text" data-uk="Заповніть форму нижче або напишіть нам напряму — вкажіть дату, групу, побажання." data-en="Fill in the form below or contact us directly — indicate the date, group, and preferences.">Заповніть форму нижче або напишіть нам напряму.</p>
+      </div>
+      <div class="step-card reveal" data-delay="80">
+        <div class="step-number">2</div>
+        <h3 class="step-title" data-uk="Ми зв'язуємось" data-en="We get in touch">Ми зв'язуємось</h3>
+        <p class="step-text" data-uk="Протягом 2–4 годин у робочий час уточнюємо деталі й складаємо орієнтовну програму." data-en="Within 2–4 hours during working hours we clarify details and draft a tentative programme.">Протягом 2–4 годин уточнюємо деталі та пропонуємо програму.</p>
+      </div>
+      <div class="step-card reveal" data-delay="160">
+        <div class="step-number">3</div>
+        <h3 class="step-title" data-uk="Погоджуємо маршрут" data-en="We finalise the route">Погоджуємо маршрут</h3>
+        <p class="step-text" data-uk="Уточнюємо точки, час, формат і мову. Після погодження підтверджуємо бронювання." data-en="We finalise stops, timing, format, and language. After agreement, we confirm the booking.">Уточнюємо точки, час, мову. Підтверджуємо бронювання.</p>
+      </div>
+      <div class="step-card reveal" data-delay="240">
+        <div class="step-number">4</div>
+        <h3 class="step-title" data-uk="Виїжджаємо" data-en="Let's go">Виїжджаємо</h3>
+        <p class="step-text" data-uk="Надсилаємо всі деталі перед екскурсією. Вам залишається лише прийти у призначений час." data-en="We send all details before the tour. You just need to arrive at the agreed time.">Надсилаємо всі деталі. Вам залишається лише прийти.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INQUIRY FORM ═══════════════════════════════════════════════════════════ -->
+<section class="bg-surface" id="inquiry-form" aria-labelledby="form-title">
+  <div class="container" style="max-width:760px">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Замовити тур" data-en="Request a tour">Замовити тур</p>
+      <h2 class="section-title" id="form-title" data-uk="Залиште запит на приватний тур" data-en="Leave a request for a private tour">Залиште запит на приватний тур</h2>
+      <p class="section-text" data-uk="Ми відповімо протягом кількох годин і запропонуємо маршрут під ваш запит." data-en="We will respond within a few hours and suggest a route for your request.">
+        Ми відповімо протягом кількох годин і запропонуємо маршрут під ваш запит.
+      </p>
+    </div>
+
+    <form onsubmit="event.preventDefault();this.innerHTML='<div style=\'text-align:center;padding:40px 0\'><p style=\'font-family:var(--font-heading);font-size:1.75rem;color:var(--color-primary);margin-bottom:8px\'>Дякуємо!</p><p style=\'color:var(--color-text-soft)\'>Ми зв\'яжемося з вами найближчим часом.</p></div>'" style="display:flex;flex-direction:column;gap:16px">
+      <div class="form-grid form-grid-2" style="display:grid;grid-template-columns:1fr;gap:16px">
+        <div class="form-group">
+          <label class="form-label" for="name" data-uk="Ваше ім'я" data-en="Your name">Ваше ім'я</label>
+          <input class="form-input" id="name" type="text" required placeholder="Олена Коваль">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="phone" data-uk="Телефон або месенджер" data-en="Phone or messenger">Телефон або месенджер</label>
+          <input class="form-input" id="phone" type="tel" placeholder="+380 67 000 00 00">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="email">Email</label>
+        <input class="form-input" id="email" type="email" required placeholder="your@email.com">
+      </div>
+      <div class="form-grid" style="display:grid;grid-template-columns:1fr;gap:16px">
+        <div class="form-group">
+          <label class="form-label" for="tour-date" data-uk="Бажана дата" data-en="Preferred date">Бажана дата</label>
+          <input class="form-input" id="tour-date" type="date">
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="guests" data-uk="Кількість гостей" data-en="Number of guests">Кількість гостей</label>
+          <input class="form-input" id="guests" type="number" min="1" max="50" placeholder="2–8">
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="form-label" for="message" data-uk="Ваші побажання або запитання" data-en="Your wishes or questions">Ваші побажання або запитання</label>
+        <textarea class="form-textarea" id="message" rows="4" placeholder="Розкажіть про ваш запит — де хочете побувати, що цікавить, які є особливі побажання..."></textarea>
+      </div>
+      <div style="text-align:center">
+        <button type="submit" class="btn btn-primary btn-lg" data-uk="Надіслати запит" data-en="Send request">Надіслати запит</button>
+        <p style="font-size:0.8rem;color:var(--color-text-soft);margin-top:10px" data-uk="Відповідь протягом 2–4 годин у робочий час" data-en="Response within 2–4 hours during business hours">Відповідь протягом 2–4 годин у робочий час</p>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ═══ FAQ ════════════════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt">
+  <div class="container" style="max-width:720px">
+    <div class="section-header center">
+      <h2 class="section-title" data-uk="Часті запитання про приватні тури" data-en="FAQ about private tours">Часті запитання про приватні тури</h2>
+    </div>
+    <div data-accordion-group>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Яка мінімальна кількість людей?" data-en="What is the minimum group size?">Яка мінімальна кількість людей?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Приватний тур можна замовити від 1 особи. Ціна залежить від кількості людей і маршруту." data-en="A private tour can be booked for 1 person. The price depends on the number of people and the route.">
+            Приватний тур можна замовити від 1 особи. Ціна залежить від кількості людей і маршруту.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Чи можна побудувати абсолютно індивідуальний маршрут?" data-en="Can the route be completely custom?">Чи можна побудувати абсолютно індивідуальний маршрут?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Так. Ви можете вказати точки, які хочете відвідати, тематику, формат і тривалість. Ми побудуємо маршрут під ваш запит." data-en="Yes. You can specify places you want to visit, the theme, format, and duration. We will build the route to your request.">
+            Так. Ви можете вказати точки, які хочете відвідати, тематику, формат і тривалість. Ми побудуємо маршрут під ваш запит.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Як відбувається оплата?" data-en="How does payment work?">Як відбувається оплата?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Після узгодження маршруту та умов ми виставляємо рахунок. Оплата на карту або банківський переказ." data-en="After agreeing on the route and terms, we send an invoice. Payment by card or bank transfer.">
+            Після узгодження маршруту та умов ми виставляємо рахунок. Оплата на карту або банківський переказ.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Відкрий Вінниччину</div>
+        <p class="footer-tagline" data-uk="Екскурсії, маршрути та приватні тури по Вінниці та Поділлю." data-en="Excursions, routes, and private tours around Vinnytsia and Podillia.">Екскурсії, маршрути та приватні тури по Вінниці та Поділлю.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-phone"/></svg><a href="tel:+380670000000">+380 67 000 00 00</a></div>
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-mail"/></svg><a href="mailto:hello@discover-vinnychchyna.example">hello@discover-vinnychchyna.example</a></div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Екскурсії" data-en="Excursions">Екскурсії</div>
+        <nav class="footer-links">
+          <a href="excursions.html" data-uk="Всі маршрути" data-en="All routes">Всі маршрути</a>
+          <a href="private-tours.html" data-uk="Приватні тури" data-en="Private tours">Приватні тури</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Інформація" data-en="Information">Інформація</div>
+        <nav class="footer-links">
+          <a href="about-region.html" data-uk="Про регіон" data-en="About region">Про регіон</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contacts.html" data-uk="Контакти" data-en="Contacts">Контакти</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">UA / EN</div>
+        <div style="display:flex;gap:8px">
+          <button class="lang-btn" data-lang="uk" style="background:var(--color-primary);color:#fff;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">UA</button>
+          <button class="lang-btn" data-lang="en" style="background:rgba(255,255,255,0.1);color:#B7C4BE;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">EN</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Відкрий Вінниччину.</p>
+      <nav class="footer-legal">
+        <a href="#" data-uk="Конфіденційність" data-en="Privacy">Конфіденційність</a>
+        <a href="#" data-uk="Умови" data-en="Terms">Умови</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Екскурсії по Вінниччині та Поділлю — міські прогулянки, одноденні виїзди, гастро-маршрути, приватні тури.">
+  <title>Відкрий Вінниччину — Екскурсії по Вінниці та Поділлю</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="home">
+
+<!-- SVG Sprite -->
+<div style="display:none" aria-hidden="true">
+  <svg><use href="assets/icons/sprite.svg#"/></svg>
+</div>
+<object type="image/svg+xml" data="assets/icons/sprite.svg" style="display:none" aria-hidden="true"></object>
+
+<!-- ═══ HEADER ════════════════════════════════════════════════════════════════ -->
+<header class="site-header is-transparent" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo" aria-label="Відкрий Вінниччину — на головну">
+      <span class="logo-name">Відкрий Вінниччину</span>
+      <span class="logo-sub">Discover Vinnychchyna</span>
+    </a>
+
+    <nav class="header-nav" aria-label="Основна навігація">
+      <ul data-nav-list>
+        <li><a href="index.html" aria-current="page">Головна</a></li>
+        <li><a href="excursions.html">Екскурсії</a></li>
+        <li><a href="private-tours.html">Приватні тури</a></li>
+        <li><a href="about-region.html">Про регіон</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-switcher" role="group" aria-label="Вибір мови">
+        <button class="lang-btn is-active" data-lang="uk" aria-pressed="true">UA</button>
+        <button class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+      </div>
+      <a href="contacts.html" class="btn btn-primary btn-sm header-cta">
+        <data-uk="Забронювати" data-en="Book now">Забронювати</data-uk>
+      </a>
+      <button class="burger-btn" aria-label="Відкрити меню" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Мобільне меню">
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu-panel">
+    <nav aria-label="Мобільна навігація">
+      <ul data-nav-list>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="excursions.html">Екскурсії</a></li>
+        <li><a href="private-tours.html">Приватні тури</a></li>
+        <li><a href="about-region.html">Про регіон</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu-cta">
+      <a href="contacts.html" class="btn btn-primary" style="width:100%;justify-content:center">
+        <span data-uk="Забронювати тур" data-en="Book a tour">Забронювати тур</span>
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ HERO ══════════════════════════════════════════════════════════════════ -->
+<section class="hero" aria-label="Головний банер">
+  <div class="hero-bg">
+    <img src="https://picsum.photos/seed/vinnytsia-hero/1600/900" alt="Краєвид Вінниччини" width="1600" height="900" fetchpriority="high">
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="container">
+      <p class="hero-eyebrow">
+        <span data-uk="Подорожі Поділлям" data-en="Travel across Podillia">Подорожі Поділлям</span>
+      </p>
+      <h1 data-uk="Екскурсії по Вінниччині, які хочеться не просто побачити, а прожити" data-en="Excursions across Vinnychchyna that you don't just see — you actually experience">
+        Екскурсії по Вінниччині, які хочеться не просто побачити, а прожити
+      </h1>
+      <p class="hero-text" data-uk="Міські прогулянки, одноденні автобусні маршрути, гастрономічні враження та приватні тури з живими історіями, сильним візуалом і людським сервісом." data-en="City walks, one-day bus routes, gastro experiences, and private tours with vivid storytelling, strong visuals, and human service.">
+        Міські прогулянки, одноденні автобусні маршрути, гастрономічні враження та приватні тури з живими історіями, сильним візуалом і людським сервісом.
+      </p>
+      <div class="hero-actions">
+        <a href="excursions.html" class="btn btn-primary btn-lg" data-uk="Переглянути екскурсії" data-en="Explore excursions">
+          Переглянути екскурсії
+        </a>
+        <a href="private-tours.html" class="btn btn-ghost btn-lg" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.4);" data-uk="Приватний тур" data-en="Private tour">
+          Приватний тур
+        </a>
+      </div>
+      <div class="hero-stats">
+        <span class="hero-stat" data-uk="25+ маршрутів" data-en="25+ routes">25+ маршрутів</span>
+        <span class="hero-stat" data-uk="Гід українською та англійською" data-en="Guide in Ukrainian & English">Гід українською та англійською</span>
+        <span class="hero-stat" data-uk="Малі групи і приватні формати" data-en="Small groups & private formats">Малі групи і приватні формати</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CATEGORIES ════════════════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="categories-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Формати екскурсій" data-en="Tour formats">Формати екскурсій</p>
+      <h2 class="section-title" id="categories-title" data-uk="Оберіть свій формат" data-en="Choose your format">Оберіть свій формат</h2>
+      <p class="section-text" data-uk="Кожен маршрут — це конкретна ідея, продуманий темп і живий контекст." data-en="Each route is a specific idea, a deliberate pace, and vivid context.">
+        Кожен маршрут — це конкретна ідея, продуманий темп і живий контекст.
+      </p>
+    </div>
+
+    <div class="grid-4">
+      <a href="excursions.html?cat=city-walks" class="category-card reveal">
+        <div class="category-icon">
+          <svg width="24" height="24"><use href="assets/icons/sprite.svg#icon-map-pin"/></svg>
+        </div>
+        <div class="category-title" data-uk="Міські прогулянки" data-en="City walks">Міські прогулянки</div>
+        <p class="category-text" data-uk="Архітектура, вулиці, єврейська спадщина, модерн і річкові панорами." data-en="Architecture, street stories, Jewish heritage, Art Nouveau, and river panoramas.">
+          Архітектура, вулиці, єврейська спадщина, модерн і річкові панорами.
+        </p>
+        <span class="category-link">
+          <span data-uk="Дивитись екскурсії" data-en="View excursions">Дивитись екскурсії</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+
+      <a href="excursions.html?cat=day-trips" class="category-card reveal" style="--delay:80ms">
+        <div class="category-icon" style="background:var(--color-secondary-soft)">
+          <svg width="24" height="24" style="color:var(--color-secondary)"><use href="assets/icons/sprite.svg#icon-bus"/></svg>
+        </div>
+        <div class="category-title" data-uk="Одноденні виїзди" data-en="One-day trips">Одноденні виїзди</div>
+        <p class="category-text" data-uk="Комфортні автобусні маршрути до палаців, садиб, парків і малих містечок." data-en="Comfortable bus routes to palaces, estates, parks, and small towns.">
+          Комфортні автобусні маршрути до палаців, садиб, парків і малих містечок.
+        </p>
+        <span class="category-link">
+          <span data-uk="Дивитись маршрути" data-en="View routes">Дивитись маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+
+      <a href="excursions.html?cat=gastro" class="category-card reveal" style="--delay:160ms">
+        <div class="category-icon" style="background:#FDE7D0">
+          <svg width="24" height="24" style="color:#B45309"><use href="assets/icons/sprite.svg#icon-heart"/></svg>
+        </div>
+        <div class="category-title" data-uk="Гастро-маршрути" data-en="Gastro routes">Гастро-маршрути</div>
+        <p class="category-text" data-uk="Подільська кухня, локальні смаки, вино, фермерські продукти." data-en="Podillian cuisine, local flavors, wine, and farm products.">
+          Подільська кухня, локальні смаки, вино, фермерські продукти.
+        </p>
+        <span class="category-link">
+          <span data-uk="Дивитись маршрути" data-en="View routes">Дивитись маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+
+      <a href="private-tours.html" class="category-card reveal" style="--delay:240ms">
+        <div class="category-icon" style="background:#E0F2FE">
+          <svg width="24" height="24" style="color:#0369A1"><use href="assets/icons/sprite.svg#icon-users"/></svg>
+        </div>
+        <div class="category-title" data-uk="Приватні тури" data-en="Private tours">Приватні тури</div>
+        <p class="category-text" data-uk="Для родини, друзів, іноземних гостей або команди — маршрут під ваш темп." data-en="For family, friends, foreign guests, or teams — a route tailored to your pace.">
+          Для родини, друзів, іноземних гостей або команди — маршрут під ваш темп.
+        </p>
+        <span class="category-link">
+          <span data-uk="Дізнатись більше" data-en="Learn more">Дізнатись більше</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ POPULAR EXCURSIONS ════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="popular-title">
+  <div class="container">
+    <div class="section-header flex-between">
+      <div>
+        <p class="section-eyebrow" data-uk="Популярні маршрути" data-en="Popular routes">Популярні маршрути</p>
+        <h2 class="section-title" id="popular-title" data-uk="Обирають найчастіше" data-en="Most popular tours">Обирають найчастіше</h2>
+      </div>
+      <a href="excursions.html" class="view-all-link">
+        <span data-uk="Всі екскурсії" data-en="All excursions">Всі екскурсії</span>
+        <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+      </a>
+    </div>
+
+    <div class="grid-3" id="featured-tours">
+      <!-- Tour cards rendered by JS or static below -->
+      <article class="tour-card reveal">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/vinnytsia-fountain/800/600" alt="Вечірня Вінниця та фонтан Roshen" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges">
+            <span class="badge" data-uk="Хіт сезону" data-en="Season favorite">Хіт сезону</span>
+            <span class="badge badge-warm" data-uk="Малі групи" data-en="Small groups">Малі групи</span>
+          </div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Міська екскурсія" data-en="City excursion">Міська екскурсія</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Вечірня Вінниця та фонтан Roshen" data-en="Evening Vinnytsia and the Roshen Fountain">Вечірня Вінниця та фонтан Roshen</a></h3>
+          <div class="tour-card-meta">
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-clock"/></svg>
+              <span data-uk="3 години" data-en="3 hours">3 години</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-map-pin"/></svg>
+              <span data-uk="Пішки + автобус" data-en="Walk + bus">Пішки + автобус</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-globe"/></svg>
+              <span>Укр / Eng</span>
+            </span>
+          </div>
+          <p class="tour-card-excerpt" data-uk="Архітектура центру, історії міста та фінал біля світломузичного фонтану на Південному Бузі." data-en="City-center architecture, local stories, and a finale by the music fountain on the Southern Bug.">
+            Архітектура центру, історії міста та фінал біля світломузичного фонтану на Південному Бузі.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">690<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour-card reveal" data-delay="120">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/podillia-estates/800/600" alt="Палаци й садиби Поділля" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges">
+            <span class="badge" data-uk="Комфортний маршрут" data-en="Comfort route">Комфортний маршрут</span>
+            <span class="badge badge-warm" data-uk="Фото-локації" data-en="Photo spots">Фото-локації</span>
+          </div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Одноденний виїзд" data-en="One-day trip">Одноденний виїзд</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Палаци й садиби Поділля" data-en="Palaces and estates of Podillia">Палаци й садиби Поділля</a></h3>
+          <div class="tour-card-meta">
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-clock"/></svg>
+              <span data-uk="9 годин" data-en="9 hours">9 годин</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-bus"/></svg>
+              <span data-uk="Автобус" data-en="Bus">Автобус</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-globe"/></svg>
+              Укр / Eng
+            </span>
+          </div>
+          <p class="tour-card-excerpt" data-uk="Маршрут для тих, хто любить історію, архітектуру, парки та неспішні атмосферні зупинки." data-en="A route for travelers who enjoy history, architecture, parks, and atmospheric stops.">
+            Маршрут для тих, хто любить історію, архітектуру, парки та неспішні атмосферні зупинки.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">1 490<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="tour-card reveal" data-delay="240">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/podillian-food/800/600" alt="Смаки Поділля: гастро-день" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges">
+            <span class="badge" data-uk="Дегустації" data-en="Tastings">Дегустації</span>
+            <span class="badge badge-warm" data-uk="Приватні групи" data-en="Private groups">Приватні групи</span>
+          </div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Гастро-тур" data-en="Gastro tour">Гастро-тур</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Смаки Поділля: гастро-день" data-en="Taste of Podillia: a gastro day">Смаки Поділля: гастро-день</a></h3>
+          <div class="tour-card-meta">
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-clock"/></svg>
+              <span data-uk="6 годин" data-en="6 hours">6 годин</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-users"/></svg>
+              <span data-uk="Мінігрупа" data-en="Small group">Мінігрупа</span>
+            </span>
+            <span class="tour-meta-item">
+              <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-globe"/></svg>
+              Укр / Eng
+            </span>
+          </div>
+          <p class="tour-card-excerpt" data-uk="Локальні продукти, фермерські історії, дегустації та красивий ритм без поспіху." data-en="Local produce, farm stories, tastings, and a beautiful slow-paced day.">
+            Локальні продукти, фермерські історії, дегустації та красивий ритм без поспіху.
+          </p>
+          <div class="tour-card-footer">
+            <div class="tour-price">
+              <span class="tour-price-label" data-uk="від" data-en="from">від</span>
+              <span class="tour-price-value">1 850<span class="tour-price-currency"> грн</span></span>
+            </div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY VINNYCHCHYNA ═══════════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="why-title">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr;gap:48px;align-items:center" class="why-grid">
+      <div>
+        <p class="section-eyebrow" data-uk="Чому Вінниччина" data-en="Why Vinnychchyna">Чому Вінниччина</p>
+        <h2 class="section-title" id="why-title" data-uk="Поділля, яке варто побачити" data-en="Podillia worth seeing">Поділля, яке варто побачити</h2>
+        <p style="color:var(--color-text-soft);margin-bottom:20px;font-size:1.0625rem;" data-uk="Вінниця — місто на Південному Бузі з унікальним поєднанням архітектурного модерну, єврейської спадщини, сучасної набережної та найбільшого плавучого фонтану Европи." data-en="Vinnytsia is a city on the Southern Bug with a unique blend of Art Nouveau architecture, Jewish heritage, a modern waterfront, and the largest floating fountain in Europe.">
+          Вінниця — місто на Південному Бузі з унікальним поєднанням архітектурного модерну, єврейської спадщини, сучасної набережної та найбільшого плавучого фонтану Европи.
+        </p>
+        <p style="color:var(--color-text-soft);margin-bottom:32px;font-size:1.0625rem;" data-uk="За містом — Поділля: середньовічні замки, маньєристичні садиби, виноробні, каньйони і сади, де кожен маршрут — це окремий ритм і настрій." data-en="Beyond the city lies Podillia: medieval castles, Mannerist estates, wineries, canyons, and gardens where every route carries its own rhythm and mood.">
+          За містом — Поділля: середньовічні замки, маньєристичні садиби, виноробні, каньйони і сади, де кожен маршрут — це окремий ритм і настрій.
+        </p>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Фонтан Roshen — найбільший плавучий фонтан Европи" data-en="Roshen Fountain — the largest floating fountain in Europe">Фонтан Roshen — найбільший плавучий фонтан Европи</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Кам'янець-Подільська фортеця та Смотрицький каньйон" data-en="Kamianets-Podilskyi Fortress and the Smotrych Canyon">Кам'янець-Подільська фортеця та Смотрицький каньйон</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Садиби й палаци Поділля з унікальними парками" data-en="Podillian estates and palaces with unique parks">Садиби й палаци Поділля з унікальними парками</span>
+          </div>
+          <div class="includes-item">
+            <div class="icon-check-circle"><svg width="11" height="11"><use href="assets/icons/sprite.svg#icon-check"/></svg></div>
+            <span data-uk="Локальна гастрономія: вино, сири, фермерські продукти" data-en="Local gastronomy: wine, cheeses, farm produce">Локальна гастрономія: вино, сири, фермерські продукти</span>
+          </div>
+        </div>
+      </div>
+      <div class="region-mosaic reveal">
+        <div class="region-mosaic-img">
+          <img src="https://picsum.photos/seed/vinnychia-why1/600/800" alt="Вінниця. Вид з набережної" loading="lazy" width="600" height="800">
+        </div>
+        <div class="region-mosaic-img">
+          <img src="https://picsum.photos/seed/vinnychia-why2/600/400" alt="Подільські поля" loading="lazy" width="600" height="400">
+        </div>
+        <div class="region-mosaic-img">
+          <img src="https://picsum.photos/seed/vinnychia-why3/600/400" alt="Архітектура Вінниці" loading="lazy" width="600" height="400">
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width:1024px) {
+    .why-grid { grid-template-columns: 1fr 1fr !important; }
+  }
+</style>
+
+<!-- ═══ HOW IT WORKS ══════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="how-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Як це працює" data-en="How it works">Як це працює</p>
+      <h2 class="section-title" id="how-title" data-uk="Три кроки до враження" data-en="Three steps to an experience">Три кроки до враження</h2>
+    </div>
+    <div class="grid-3">
+      <div class="step-card reveal">
+        <div class="step-number">1</div>
+        <h3 class="step-title" data-uk="Оберіть формат і маршрут" data-en="Choose your format and route">Оберіть формат і маршрут</h3>
+        <p class="step-text" data-uk="Переглядайте каталог, фільтруйте за тривалістю, форматом або темою — і обирайте те, що відгукується." data-en="Browse the catalog, filter by duration, format, or theme — and choose what resonates with you.">
+          Переглядайте каталог, фільтруйте за тривалістю, форматом або темою — і обирайте те, що відгукується.
+        </p>
+      </div>
+      <div class="step-card reveal" data-delay="120">
+        <div class="step-number">2</div>
+        <h3 class="step-title" data-uk="Підберіть дату та кількість гостей" data-en="Pick a date and number of guests">Підберіть дату та кількість гостей</h3>
+        <p class="step-text" data-uk="Вкажіть зручний час, кількість людей і залиште контакт — ми повернемося протягом кількох годин." data-en="Indicate a convenient time, number of people, and leave a contact — we will respond within a few hours.">
+          Вкажіть зручний час, кількість людей і залиште контакт — ми повернемося протягом кількох годин.
+        </p>
+      </div>
+      <div class="step-card reveal" data-delay="240">
+        <div class="step-number">3</div>
+        <h3 class="step-title" data-uk="Отримайте підтвердження та план поїздки" data-en="Receive confirmation and a trip plan">Отримайте підтвердження та план поїздки</h3>
+        <p class="step-text" data-uk="Після бронювання надішлемо деталі маршруту, точку зустрічі й усе необхідне для комфортної поїздки." data-en="After booking we will send route details, meeting point, and everything needed for a comfortable trip.">
+          Після бронювання надішлемо деталі маршруту, точку зустрічі й усе необхідне для комфортної поїздки.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SEASONAL HIGHLIGHTS ═══════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="seasonal-title">
+  <div class="container">
+    <div class="section-header">
+      <p class="section-eyebrow" data-uk="Сезонні маршрути" data-en="Seasonal routes">Сезонні маршрути</p>
+      <h2 class="section-title" id="seasonal-title" data-uk="Поділля в кожну пору року" data-en="Podillia in every season">Поділля в кожну пору року</h2>
+    </div>
+    <div class="grid-3">
+      <div class="seasonal-card reveal">
+        <div class="seasonal-card-bg">
+          <img src="https://picsum.photos/seed/spring-podillia/800/600" alt="Весна на Поділлі" loading="lazy" width="800" height="600">
+        </div>
+        <div class="seasonal-card-overlay"></div>
+        <div class="seasonal-card-content">
+          <p class="seasonal-season" data-uk="Весна / Квітень–Травень" data-en="Spring / April–May">Весна / Квітень–Травень</p>
+          <h3 class="seasonal-title" data-uk="Сади й цвітіння Поділля" data-en="Gardens and blossoms of Podillia">Сади й цвітіння Поділля</h3>
+          <p class="seasonal-text" data-uk="Розквітлі парки садиб, перші пікніки і свіжий зелений ритм маршрутів." data-en="Blooming estate parks, first picnics, and a fresh green rhythm of routes.">
+            Розквітлі парки садиб, перші пікніки і свіжий зелений ритм маршрутів.
+          </p>
+          <a href="excursions.html" class="btn btn-white btn-sm" data-uk="Дивитись маршрути" data-en="View routes">Дивитись маршрути</a>
+        </div>
+      </div>
+
+      <div class="seasonal-card reveal" data-delay="120">
+        <div class="seasonal-card-bg">
+          <img src="https://picsum.photos/seed/summer-vinnycia/800/600" alt="Літо у Вінниці" loading="lazy" width="800" height="600">
+        </div>
+        <div class="seasonal-card-overlay"></div>
+        <div class="seasonal-card-content">
+          <p class="seasonal-season" data-uk="Літо / Червень–Серпень" data-en="Summer / June–August">Літо / Червень–Серпень</p>
+          <h3 class="seasonal-title" data-uk="Вечірня Вінниця та фонтан" data-en="Evening Vinnytsia and the fountain">Вечірня Вінниця та фонтан</h3>
+          <p class="seasonal-text" data-uk="Висока сезонність фонтану Roshen, довгі вечори, набережна і літні маршрути." data-en="Roshen Fountain at its peak, long evenings, the embankment, and summer routes.">
+            Висока сезонність фонтану Roshen, довгі вечори, набережна і літні маршрути.
+          </p>
+          <a href="excursions.html" class="btn btn-white btn-sm" data-uk="Дивитись маршрути" data-en="View routes">Дивитись маршрути</a>
+        </div>
+      </div>
+
+      <div class="seasonal-card reveal" data-delay="240">
+        <div class="seasonal-card-bg">
+          <img src="https://picsum.photos/seed/autumn-podillia/800/600" alt="Осінь на Поділлі" loading="lazy" width="800" height="600">
+        </div>
+        <div class="seasonal-card-overlay"></div>
+        <div class="seasonal-card-content">
+          <p class="seasonal-season" data-uk="Осінь / Вересень–Жовтень" data-en="Autumn / September–October">Осінь / Вересень–Жовтень</p>
+          <h3 class="seasonal-title" data-uk="Гастро-сезон і врожай" data-en="Gastro season and harvest">Гастро-сезон і врожай</h3>
+          <p class="seasonal-text" data-uk="Дегустації вина, фермерські маршрути, яскраве листя і затишні зупинки." data-en="Wine tastings, farm routes, colorful foliage, and cozy stops.">
+            Дегустації вина, фермерські маршрути, яскраве листя і затишні зупинки.
+          </p>
+          <a href="excursions.html" class="btn btn-white btn-sm" data-uk="Дивитись маршрути" data-en="View routes">Дивитись маршрути</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ══════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="reviews-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Відгуки" data-en="Reviews">Відгуки</p>
+      <h2 class="section-title" id="reviews-title" data-uk="Що кажуть гості" data-en="What guests say">Що кажуть гості</h2>
+    </div>
+    <div class="grid-3">
+      <div class="review-card reveal">
+        <div class="review-stars" aria-label="5 з 5 зірок">
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+        </div>
+        <p class="review-quote" data-uk="Дуже гарний баланс між фактами й атмосферою. Не перевантажено, але після екскурсії реально відчуваєш місто." data-en="A very good balance between facts and atmosphere. Not overloaded, yet after the tour you genuinely feel the city.">
+          «Дуже гарний баланс між фактами й атмосферою. Не перевантажено, але після екскурсії реально відчуваєш місто.»
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">М</div>
+          <div>
+            <div class="review-name">Марія</div>
+            <div class="review-city">Львів</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal" data-delay="120">
+        <div class="review-stars" aria-label="5 з 5 зірок">
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+        </div>
+        <p class="review-quote" data-uk="Було комфортно навіть для іноземних гостей. Маршрут логічний, темп приємний, фінал біля фонтану справді працює." data-en="Comfortable even for foreign guests. The route is logical, the pace is pleasant, and the fountain finale really works.">
+          «Comfortable even for foreign guests. The route is logical, the pace is pleasant, and the fountain finale really works.»
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">J</div>
+          <div>
+            <div class="review-name">James</div>
+            <div class="review-city">London</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="review-card reveal" data-delay="240">
+        <div class="review-stars" aria-label="5 з 5 зірок">
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+          <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-star"/></svg>
+        </div>
+        <p class="review-quote" data-uk="Сайт я б відкрила й вдруге: виглядає спокійно, без метушні, а сама екскурсія звучить переконливо." data-en="I would open this site again: it feels calm, without noise, and the excursion itself sounds convincing.">
+          «Сайт я б відкрила й вдруге: виглядає спокійно, без метушні, а сама екскурсія звучить переконливо.»
+        </p>
+        <div class="review-author">
+          <div class="review-avatar">І</div>
+          <div>
+            <div class="review-name">Ірина</div>
+            <div class="review-city">Київ</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PRIVATE TOURS CTA ═════════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="private-cta-title">
+  <div class="container">
+    <div class="promo-banner">
+      <div>
+        <p class="label" style="color:rgba(248,250,252,0.6);margin-bottom:8px" data-uk="Приватні тури" data-en="Private tours">Приватні тури</p>
+        <h2 class="promo-banner-title" id="private-cta-title" data-uk="Тур для вашої групи — від ідеї до маршруту" data-en="A tour for your group — from idea to route">Тур для вашої групи — від ідеї до маршруту</h2>
+        <p class="promo-banner-text" data-uk="Родина, корпоративна команда, іноземні гості або шкільна група. Складемо маршрут, підберемо дату і мову супроводу." data-en="Family, corporate team, foreign guests, or a school group. We'll plan the route, date, and guide language.">
+          Родина, корпоративна команда, іноземні гості або шкільна група. Складемо маршрут, підберемо дату і мову супроводу.
+        </p>
+      </div>
+      <a href="private-tours.html" class="btn btn-white btn-lg" style="flex-shrink:0" data-uk="Дізнатись більше" data-en="Learn more">Дізнатись більше</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ PREVIEW ════════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="faq-title">
+  <div class="container" style="max-width:760px">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Питання та відповіді" data-en="Questions & answers">Питання та відповіді</p>
+      <h2 class="section-title" id="faq-title" data-uk="Часті запитання" data-en="Frequently asked questions">Часті запитання</h2>
+    </div>
+    <div data-accordion-group>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span data-uk="Чи можна приєднатися з дитиною?" data-en="Can I join with a child?">Чи можна приєднатися з дитиною?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body" role="region">
+          <div class="accordion-body-inner" data-uk="Так, але ми рекомендуємо цю екскурсію для дітей від 8 років, яким вже цікаві міські історії та вечірній формат." data-en="Yes. We usually recommend this excursion for children aged 8+ who can enjoy city stories and an evening format.">
+            Так, але ми рекомендуємо цю екскурсію для дітей від 8 років, яким вже цікаві міські історії та вечірній формат.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span data-uk="Що буде у випадку дощу?" data-en="What happens in case of rain?">Що буде у випадку дощу?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body" role="region">
+          <div class="accordion-body-inner" data-uk="Легка негода не заважає маршруту. У разі сильного дощу ми запропонуємо перенесення або альтернативний формат." data-en="Light rain does not normally affect the route. In case of heavy rain, we offer rescheduling or an alternative format.">
+            Легка негода не заважає маршруту. У разі сильного дощу ми запропонуємо перенесення або альтернативний формат.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span data-uk="Які умови скасування?" data-en="What is the cancellation policy?">Які умови скасування?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body" role="region">
+          <div class="accordion-body-inner" data-uk="Безкоштовне скасування можливе за 48 годин до початку. Для приватних турів умови можуть відрізнятися." data-en="Free cancellation is available up to 48 hours before the start. Private tours may have a different policy.">
+            Безкоштовне скасування можливе за 48 годин до початку. Для приватних турів умови можуть відрізнятися.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger" aria-expanded="false">
+          <span data-uk="Чи можна замовити тур англійською?" data-en="Can I request the tour in English?">Чи можна замовити тур англійською?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body" role="region">
+          <div class="accordion-body-inner" data-uk="Так, для більшості маршрутів доступний супровід англійською мовою за попереднім запитом." data-en="Yes. Most routes can be guided in English on prior request.">
+            Так, для більшості маршрутів доступний супровід англійською мовою за попереднім запитом.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px">
+      <a href="faq.html" class="view-all-link">
+        <span data-uk="Всі запитання" data-en="All questions">Всі запитання</span>
+        <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ NEWSLETTER STRIP ══════════════════════════════════════════════════════ -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="newsletter-strip">
+      <div class="newsletter-text">
+        <h3 class="newsletter-title" data-uk="Дізнавайтесь про нові маршрути" data-en="Stay updated on new routes">Дізнавайтесь про нові маршрути</h3>
+        <p class="newsletter-sub" data-uk="Залиште e-mail — надішлемо сезонні маршрути й новинки." data-en="Leave your email — we'll send seasonal routes and news.">
+          Залиште e-mail — надішлемо сезонні маршрути й новинки.
+        </p>
+      </div>
+      <form class="newsletter-form" onsubmit="event.preventDefault();this.innerHTML='<p style=\'color:var(--color-primary);font-weight:600\'>Дякуємо! Ми на зв\'язку.</p>'">
+        <input type="email" class="form-input" placeholder="your@email.com" aria-label="Email адреса" required>
+        <button type="submit" class="btn btn-primary" data-uk="Підписатись" data-en="Subscribe">Підписатись</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Відкрий Вінниччину</div>
+        <p class="footer-tagline" data-uk="Екскурсії, маршрути та приватні тури по Вінниці та Поділлю." data-en="Excursions, routes, and private tours around Vinnytsia and Podillia.">
+          Екскурсії, маршрути та приватні тури по Вінниці та Поділлю.
+        </p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item">
+            <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-phone"/></svg>
+            <a href="tel:+380670000000">+380 67 000 00 00</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-mail"/></svg>
+            <a href="mailto:hello@discover-vinnychchyna.example">hello@discover-vinnychchyna.example</a>
+          </div>
+          <div class="footer-contact-item">
+            <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-send"/></svg>
+            <a href="contacts.html">@discovervinnytsia</a>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-uk="Екскурсії" data-en="Excursions">Екскурсії</div>
+        <nav class="footer-links">
+          <a href="excursions.html" data-uk="Всі маршрути" data-en="All routes">Всі маршрути</a>
+          <a href="excursions.html?cat=city-walks" data-uk="Міські прогулянки" data-en="City walks">Міські прогулянки</a>
+          <a href="excursions.html?cat=day-trips" data-uk="Одноденні виїзди" data-en="One-day trips">Одноденні виїзди</a>
+          <a href="excursions.html?cat=gastro" data-uk="Гастро-маршрути" data-en="Gastro routes">Гастро-маршрути</a>
+          <a href="private-tours.html" data-uk="Приватні тури" data-en="Private tours">Приватні тури</a>
+        </nav>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-uk="Про нас" data-en="About">Про нас</div>
+        <nav class="footer-links">
+          <a href="about-region.html" data-uk="Про регіон" data-en="About the region">Про регіон</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contacts.html" data-uk="Контакти" data-en="Contacts">Контакти</a>
+        </nav>
+      </div>
+
+      <div>
+        <div class="footer-col-title" data-uk="Мова / Language" data-en="Language / Мова">Мова / Language</div>
+        <div style="display:flex;gap:8px;margin-bottom:20px">
+          <button class="lang-btn" data-lang="uk" style="background:var(--color-primary);color:#fff;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">UA</button>
+          <button class="lang-btn" data-lang="en" style="background:rgba(255,255,255,0.1);color:#B7C4BE;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">EN</button>
+        </div>
+        <div class="footer-col-title" style="margin-top:8px" data-uk="Соціальні мережі" data-en="Social media">Соціальні мережі</div>
+        <div style="display:flex;gap:8px">
+          <a href="#" aria-label="Instagram" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#B7C4BE;font-size:0.75rem;font-weight:700;transition:background 200ms">IG</a>
+          <a href="#" aria-label="Telegram" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#B7C4BE;font-size:0.75rem;font-weight:700;transition:background 200ms">TG</a>
+          <a href="#" aria-label="Facebook" style="width:36px;height:36px;border-radius:8px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;color:#B7C4BE;font-size:0.75rem;font-weight:700;transition:background 200ms">FB</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Відкрий Вінниччину. <span data-uk="Усі права захищено." data-en="All rights reserved.">Усі права захищено.</span></p>
+      <nav class="footer-legal">
+        <a href="#" data-uk="Конфіденційність" data-en="Privacy policy">Конфіденційність</a>
+        <a href="#" data-uk="Умови використання" data-en="Terms of use">Умови використання</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

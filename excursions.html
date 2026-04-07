@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог екскурсій по Вінниччині: міські прогулянки, одноденні виїзди, гастро-маршрути. Фільтри за форматом і тривалістю.">
+  <title>Екскурсії — Відкрий Вінниччину</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="excursions">
+
+<!-- ═══ HEADER ════════════════════════════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo">
+      <span class="logo-name">Відкрий Вінниччину</span>
+      <span class="logo-sub">Discover Vinnychchyna</span>
+    </a>
+    <nav class="header-nav" aria-label="Основна навігація">
+      <ul data-nav-list>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="excursions.html" aria-current="page">Екскурсії</a></li>
+        <li><a href="private-tours.html">Приватні тури</a></li>
+        <li><a href="about-region.html">Про регіон</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher" role="group" aria-label="Вибір мови">
+        <button class="lang-btn is-active" data-lang="uk">UA</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="contacts.html" class="btn btn-primary btn-sm header-cta" data-uk="Забронювати" data-en="Book now">Забронювати</a>
+      <button class="burger-btn" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" role="dialog" aria-label="Мобільне меню">
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu-panel">
+    <nav><ul data-nav-list>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="excursions.html">Екскурсії</a></li>
+      <li><a href="private-tours.html">Приватні тури</a></li>
+      <li><a href="about-region.html">Про регіон</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contacts.html">Контакти</a></li>
+    </ul></nav>
+    <div class="mobile-menu-cta"><a href="contacts.html" class="btn btn-primary" style="width:100%;justify-content:center" data-uk="Забронювати тур" data-en="Book a tour">Забронювати тур</a></div>
+  </div>
+</div>
+
+<!-- ═══ PAGE HERO ═════════════════════════════════════════════════════════════ -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-content">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <a href="index.html" data-uk="Головна" data-en="Home">Головна</a>
+        <span class="breadcrumb-sep">›</span>
+        <span data-uk="Екскурсії" data-en="Excursions">Екскурсії</span>
+      </nav>
+      <h1 data-uk="Екскурсії по Вінниччині" data-en="Excursions across Vinnychchyna">Екскурсії по Вінниччині</h1>
+      <p data-uk="25+ маршрутів для міських прогулянок, одноденних виїздів та гастро-турів. Українська та англійська мова супроводу." data-en="25+ routes for city walks, one-day trips, and gastro tours. Ukrainian and English guiding available.">
+        25+ маршрутів для міських прогулянок, одноденних виїздів та гастро-турів. Українська та англійська мова супроводу.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FILTER BAR ════════════════════════════════════════════════════════════ -->
+<div class="filter-bar" role="search" aria-label="Фільтри екскурсій">
+  <div class="container">
+    <div class="filter-bar-inner">
+      <div data-filter-group="category" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center">
+        <span class="label" style="color:var(--color-text-soft);margin-right:4px" data-uk="Формат:" data-en="Format:">Формат:</span>
+        <button class="filter-chip is-active" data-value="all">
+          <span data-uk="Всі" data-en="All">Всі</span>
+        </button>
+        <button class="filter-chip" data-value="city">
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-map-pin"/></svg>
+          <span data-uk="Міські" data-en="City">Міські</span>
+        </button>
+        <button class="filter-chip" data-value="day-trip">
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-bus"/></svg>
+          <span data-uk="Одноденні" data-en="One-day">Одноденні</span>
+        </button>
+        <button class="filter-chip" data-value="gastro">
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-heart"/></svg>
+          <span data-uk="Гастро" data-en="Gastro">Гастро</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ TOURS GRID ════════════════════════════════════════════════════════════ -->
+<section>
+  <div class="container">
+    <div class="results-bar">
+      <p class="results-count">
+        <span data-uk="Знайдено:" data-en="Found:">Знайдено:</span>
+        <strong id="results-count">6</strong>
+        <span data-uk="екскурсій" data-en="excursions">екскурсій</span>
+      </p>
+      <div style="display:flex;align-items:center;gap:8px">
+        <span class="label" style="color:var(--color-text-soft)" data-uk="Сортування:" data-en="Sort:">Сортування:</span>
+        <select class="form-input" style="height:38px;padding:0 12px;width:auto;font-size:0.875rem" aria-label="Сортування">
+          <option data-uk="Популярні" data-en="Popular">Популярні</option>
+          <option data-uk="Ціна: зростання" data-en="Price: low to high">Ціна: зростання</option>
+          <option data-uk="Тривалість" data-en="Duration">Тривалість</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="grid-3" id="tours-grid">
+      <!-- Rendered by main.js initExcursionsPage() -->
+      <!-- Fallback static content for browsers without JS -->
+      <noscript>
+        <p style="color:var(--color-text-soft)">Будь ласка, увімкніть JavaScript для відображення каталогу екскурсій.</p>
+      </noscript>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PROMO PRIVATE ═════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt">
+  <div class="container">
+    <div class="promo-banner">
+      <div>
+        <p class="label" style="color:rgba(248,250,252,0.6);margin-bottom:8px" data-uk="Не знайшли потрібне?" data-en="Didn't find what you need?">Не знайшли потрібне?</p>
+        <h2 class="promo-banner-title" data-uk="Замовте приватний тур" data-en="Order a private tour">Замовте приватний тур</h2>
+        <p class="promo-banner-text" data-uk="Складемо індивідуальний маршрут під ваш запит, групу і дату." data-en="We'll build a custom route for your request, group, and date.">
+          Складемо індивідуальний маршрут під ваш запит, групу і дату.
+        </p>
+      </div>
+      <a href="private-tours.html" class="btn btn-white btn-lg" style="flex-shrink:0" data-uk="Дізнатись умови" data-en="Learn more">Дізнатись умови</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ MINI ═══════════════════════════════════════════════════════════════ -->
+<section class="bg-surface">
+  <div class="container" style="max-width:720px">
+    <div class="section-header center">
+      <h2 class="section-title" data-uk="Часті запитання" data-en="Frequently asked questions">Часті запитання</h2>
+    </div>
+    <div data-accordion-group>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Як забронювати екскурсію?" data-en="How do I book an excursion?">Як забронювати екскурсію?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Відкрийте сторінку екскурсії, оберіть дату й натисніть «Забронювати». Або напишіть нам напряму в мессенджер — ми все організуємо." data-en="Open the excursion page, choose a date, and click 'Book'. Or contact us directly in messenger — we'll arrange everything.">
+            Відкрийте сторінку екскурсії, оберіть дату й натисніть «Забронювати». Або напишіть нам напряму в мессенджер — ми все організуємо.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Скільки людей може бути в групі?" data-en="How many people can be in a group?">Скільки людей може бути в групі?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Більшість групових екскурсій розраховані на 8–18 осіб. Для менших або більших груп пропонуємо приватний формат." data-en="Most group excursions are designed for 8–18 people. For smaller or larger groups, we offer a private format.">
+            Більшість групових екскурсій розраховані на 8–18 осіб. Для менших або більших груп пропонуємо приватний формат.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <button class="accordion-trigger">
+          <span data-uk="Чи потрібна попередня підготовка?" data-en="Is any preparation required?">Чи потрібна попередня підготовка?</span>
+          <svg><use href="assets/icons/sprite.svg#icon-chevron-down"/></svg>
+        </button>
+        <div class="accordion-body">
+          <div class="accordion-body-inner" data-uk="Ні. Після бронювання ми надішлемо все необхідне: деталі маршруту, де зустрічатись і що взяти." data-en="No. After booking we will send everything you need: route details, where to meet, and what to bring.">
+            Ні. Після бронювання ми надішлемо все необхідне: деталі маршруту, де зустрічатись і що взяти.
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:32px">
+      <a href="faq.html" class="view-all-link">
+        <span data-uk="Всі запитання" data-en="All questions">Всі запитання</span>
+        <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Відкрий Вінниччину</div>
+        <p class="footer-tagline" data-uk="Екскурсії, маршрути та приватні тури по Вінниці та Поділлю." data-en="Excursions, routes, and private tours around Vinnytsia and Podillia.">Екскурсії, маршрути та приватні тури по Вінниці та Поділлю.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-phone"/></svg><a href="tel:+380670000000">+380 67 000 00 00</a></div>
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-mail"/></svg><a href="mailto:hello@discover-vinnychchyna.example">hello@discover-vinnychchyna.example</a></div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Екскурсії" data-en="Excursions">Екскурсії</div>
+        <nav class="footer-links">
+          <a href="excursions.html" data-uk="Всі маршрути" data-en="All routes">Всі маршрути</a>
+          <a href="private-tours.html" data-uk="Приватні тури" data-en="Private tours">Приватні тури</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Інформація" data-en="Information">Інформація</div>
+        <nav class="footer-links">
+          <a href="about-region.html" data-uk="Про регіон" data-en="About region">Про регіон</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contacts.html" data-uk="Контакти" data-en="Contacts">Контакти</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">UA / EN</div>
+        <div style="display:flex;gap:8px">
+          <button class="lang-btn" data-lang="uk" style="background:var(--color-primary);color:#fff;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">UA</button>
+          <button class="lang-btn" data-lang="en" style="background:rgba(255,255,255,0.1);color:#B7C4BE;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">EN</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Відкрий Вінниччину.</p>
+      <nav class="footer-legal">
+        <a href="#" data-uk="Конфіденційність" data-en="Privacy">Конфіденційність</a>
+        <a href="#" data-uk="Умови" data-en="Terms">Умови</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

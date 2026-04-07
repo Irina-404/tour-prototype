@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 700" fill="none">
+  <rect width="1400" height="700" fill="#18312B"/>
+  <rect x="0" y="0" width="1400" height="700" fill="url(#heroGrad)"/>
+  <defs>
+    <linearGradient id="heroGrad" x1="0" y1="0" x2="1400" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#18312B"/>
+      <stop offset="60%" stop-color="#0F4A3F"/>
+      <stop offset="100%" stop-color="#1a3a2e"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="700" cy="750" rx="700" ry="300" fill="#0F766E" opacity="0.15"/>
+  <circle cx="200" cy="200" r="150" fill="#0F766E" opacity="0.08"/>
+  <circle cx="1200" cy="500" r="200" fill="#B45309" opacity="0.06"/>
+  <text x="700" y="340" text-anchor="middle" font-family="Georgia,serif" font-size="36" fill="#E8EFEA" opacity="0.4">Відкрий Вінниччину</text>
+  <text x="700" y="390" text-anchor="middle" font-family="Georgia,serif" font-size="18" fill="#B7C4BE" opacity="0.5">Discover Vinnychchyna</text>
+</svg>

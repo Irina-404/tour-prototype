@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Про Вінниччину та Поділля — природа, архітектура, гастрономія, культура та кращі сезони для поїздки.">
+  <title>Про регіон — Відкрий Вінниччину</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body data-page="about-region">
+
+<!-- ═══ HEADER ════════════════════════════════════════════════════════════════ -->
+<header class="site-header" role="banner">
+  <div class="header-inner">
+    <a href="index.html" class="header-logo">
+      <span class="logo-name">Відкрий Вінниччину</span>
+      <span class="logo-sub">Discover Vinnychchyna</span>
+    </a>
+    <nav class="header-nav" aria-label="Основна навігація">
+      <ul data-nav-list>
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="excursions.html">Екскурсії</a></li>
+        <li><a href="private-tours.html">Приватні тури</a></li>
+        <li><a href="about-region.html" aria-current="page">Про регіон</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+      </ul>
+    </nav>
+    <div class="header-actions">
+      <div class="lang-switcher" role="group" aria-label="Вибір мови">
+        <button class="lang-btn is-active" data-lang="uk">UA</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+      <a href="contacts.html" class="btn btn-primary btn-sm header-cta" data-uk="Забронювати" data-en="Book now">Забронювати</a>
+      <button class="burger-btn" aria-label="Відкрити меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" role="dialog" aria-label="Мобільне меню">
+  <div class="mobile-menu-overlay"></div>
+  <div class="mobile-menu-panel">
+    <nav><ul data-nav-list>
+      <li><a href="index.html">Головна</a></li>
+      <li><a href="excursions.html">Екскурсії</a></li>
+      <li><a href="private-tours.html">Приватні тури</a></li>
+      <li><a href="about-region.html">Про регіон</a></li>
+      <li><a href="faq.html">FAQ</a></li>
+      <li><a href="contacts.html">Контакти</a></li>
+    </ul></nav>
+    <div class="mobile-menu-cta"><a href="excursions.html" class="btn btn-primary" style="width:100%;justify-content:center" data-uk="Переглянути екскурсії" data-en="View excursions">Переглянути екскурсії</a></div>
+  </div>
+</div>
+
+<!-- ═══ PAGE HERO ═════════════════════════════════════════════════════════════ -->
+<section class="page-hero" style="padding-bottom:80px">
+  <div class="container">
+    <div class="page-hero-content">
+      <nav aria-label="Breadcrumb" class="breadcrumb">
+        <a href="index.html" data-uk="Головна" data-en="Home">Головна</a>
+        <span class="breadcrumb-sep">›</span>
+        <span data-uk="Про регіон" data-en="About the region">Про регіон</span>
+      </nav>
+      <h1 data-uk="Вінниччина та Поділля" data-en="Vinnychchyna and Podillia">Вінниччина та Поділля</h1>
+      <p data-uk="Регіон з живою природою, кількасотрічними садибами, унікальною архітектурою і місцевою кухнею, що заслуговує окремої подорожі." data-en="A region with living nature, centuries-old estates, unique architecture, and local cuisine that deserves a separate journey.">
+        Регіон з живою природою, кількасотрічними садибами, унікальною архітектурою і місцевою кухнею, що заслуговує окремої подорожі.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INTRO EDITORIAL ═══════════════════════════════════════════════════════ -->
+<section class="bg-surface">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr;gap:48px;align-items:center" class="about-split">
+      <div class="reveal">
+        <div class="region-mosaic" style="height:420px">
+          <div class="region-mosaic-img">
+            <img src="https://picsum.photos/seed/region-1/600/800" alt="Пейзаж Поділля" loading="lazy" width="600" height="800">
+          </div>
+          <div class="region-mosaic-img">
+            <img src="https://picsum.photos/seed/region-2/600/400" alt="Річка Південний Буг" loading="lazy" width="600" height="400">
+          </div>
+          <div class="region-mosaic-img">
+            <img src="https://picsum.photos/seed/region-3/600/400" alt="Архітектура Вінниці" loading="lazy" width="600" height="400">
+          </div>
+        </div>
+      </div>
+      <div>
+        <p class="section-eyebrow" data-uk="Що таке Поділля" data-en="What is Podillia">Що таке Поділля</p>
+        <h2 class="section-title" data-uk="Земля між Бугом і Дністром" data-en="The land between the Bug and the Dnister">Земля між Бугом і Дністром</h2>
+        <p style="color:var(--color-text-soft);margin-bottom:16px;font-size:1.0625rem" data-uk="Поділля — один із найбагатших культурних регіонів України. Тут змішалися польська, єврейська, українська й османська спадщина, залишивши сліди в архітектурі, кухні, назвах і традиціях." data-en="Podillia is one of Ukraine's culturally richest regions. Here, Polish, Jewish, Ukrainian, and Ottoman heritages mingled, leaving traces in architecture, cuisine, place names, and traditions.">
+          Поділля — один із найбагатших культурних регіонів України. Тут змішалися польська, єврейська, українська й османська спадщина, залишивши сліди в архітектурі, кухні, назвах і традиціях.
+        </p>
+        <p style="color:var(--color-text-soft);margin-bottom:16px;font-size:1.0625rem" data-uk="Вінниця — обласний центр і точка відліку. Місто на Південному Бузі з відомим фонтаном Roshen, прекрасним модерном, набережною і виразним духом провінційного інтелектуального центру." data-en="Vinnytsia is the regional center and starting point. A city on the Southern Bug with the famous Roshen Fountain, beautiful Art Nouveau, a waterfront, and the spirit of a sophisticated provincial hub.">
+          Вінниця — обласний центр і точка відліку. Місто на Південному Бузі з відомим фонтаном Roshen, прекрасним модерном, набережною і виразним духом провінційного інтелектуального центру.
+        </p>
+        <p style="color:var(--color-text-soft);font-size:1.0625rem" data-uk="За межами Вінниці — Поділля у всій красі: Кам'янець-Подільський, Меджибіж, Хмільник, Шаргород, Тиврів — кожне місто зі своєю унікальною та маловідомою широкому туристу спадщиною." data-en="Beyond Vinnytsia lies Podillia in full beauty: Kamianets-Podilskyi, Medzhybizh, Khmilnyk, Sharhorod, Tyvrivtsi — each town with its unique and underappreciated heritage.">
+          За межами Вінниці — Поділля у всій красі: Кам'янець-Подільський, Меджибіж, Хмільник, Шаргород, Тиврів — кожне місто зі своєю унікальною та маловідомою широкому туристу спадщиною.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width:1024px) { .about-split { grid-template-columns: 1fr 1fr !important; } }
+</style>
+
+<!-- ═══ THEMES GRID ════════════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="themes-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Теми й напрямки" data-en="Themes and directions">Теми й напрямки</p>
+      <h2 class="section-title" id="themes-title" data-uk="Що є в регіоні" data-en="What the region has to offer">Що є в регіоні</h2>
+    </div>
+    <div class="grid-4">
+      <a href="excursions.html?cat=city-walks" class="category-card reveal">
+        <div class="category-icon">
+          <svg width="24" height="24"><use href="assets/icons/sprite.svg#icon-map-pin"/></svg>
+        </div>
+        <div class="category-title" data-uk="Архітектура й міста" data-en="Architecture & towns">Архітектура й міста</div>
+        <p class="category-text" data-uk="Вінниця, Кам'янець-Подільський, Шаргород, Хмільник — кожне місто як окремий світ." data-en="Vinnytsia, Kamianets-Podilskyi, Sharhorod, Khmilnyk — each town a world of its own.">
+          Вінниця, Кам'янець-Подільський, Шаргород, Хмільник — кожне місто як окремий світ.
+        </p>
+        <span class="category-link">
+          <span data-uk="Маршрути" data-en="Routes">Маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+      <a href="excursions.html?cat=day-trips" class="category-card reveal" data-delay="80">
+        <div class="category-icon" style="background:var(--color-secondary-soft)">
+          <svg width="24" height="24" style="color:var(--color-secondary)"><use href="assets/icons/sprite.svg#icon-leaf"/></svg>
+        </div>
+        <div class="category-title" data-uk="Природа й ландшафти" data-en="Nature & landscapes">Природа й ландшафти</div>
+        <p class="category-text" data-uk="Смотрицький каньйон, долина Бугу, парки садиб і сади — природа Поділля вражає." data-en="Smotrych Canyon, Bug valley, estate parks and orchards — Podillia's nature astonishes.">
+          Смотрицький каньйон, долина Бугу, парки садиб і сади — природа Поділля вражає.
+        </p>
+        <span class="category-link">
+          <span data-uk="Маршрути" data-en="Routes">Маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+      <a href="excursions.html?cat=gastro" class="category-card reveal" data-delay="160">
+        <div class="category-icon" style="background:#FDE7D0">
+          <svg width="24" height="24" style="color:#B45309"><use href="assets/icons/sprite.svg#icon-heart"/></svg>
+        </div>
+        <div class="category-title" data-uk="Гастрономія й вино" data-en="Gastronomy & wine">Гастрономія й вино</div>
+        <p class="category-text" data-uk="Місцеві виноробні, сирні майстерні, фермерські продукти та традиційна подільська кухня." data-en="Local wineries, cheese workshops, farm produce, and traditional Podillian cuisine.">
+          Місцеві виноробні, сирні майстерні, фермерські продукти та традиційна подільська кухня.
+        </p>
+        <span class="category-link">
+          <span data-uk="Маршрути" data-en="Routes">Маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+      <a href="excursions.html?cat=day-trips" class="category-card reveal" data-delay="240">
+        <div class="category-icon" style="background:#E0F2FE">
+          <svg width="24" height="24" style="color:#0369A1"><use href="assets/icons/sprite.svg#icon-shield"/></svg>
+        </div>
+        <div class="category-title" data-uk="Замки й фортеці" data-en="Castles & fortresses">Замки й фортеці</div>
+        <p class="category-text" data-uk="Кам'янець-Подільська фортеця, Меджибізький замок, Хмільницький палац — середньовічна спадщина." data-en="Kamianets-Podilskyi Fortress, Medzhybizh Castle, Khmilnyk Palace — medieval heritage.">
+          Кам'янець-Подільська фортеця, Меджибізький замок, Хмільницький палац — середньовічна спадщина.
+        </p>
+        <span class="category-link">
+          <span data-uk="Маршрути" data-en="Routes">Маршрути</span>
+          <svg width="14" height="14"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CULTURE STRIP ═════════════════════════════════════════════════════════ -->
+<section class="bg-dark" style="padding-block:72px">
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr;gap:48px" class="culture-grid">
+      <div>
+        <p class="section-eyebrow" style="color:var(--color-primary)" data-uk="Культура й спадщина" data-en="Culture & heritage">Культура й спадщина</p>
+        <h2 class="section-title" style="color:#fff;margin-bottom:20px" data-uk="Багатошарова ідентичність Поділля" data-en="Podillia's layered identity">Багатошарова ідентичність Поділля</h2>
+        <p style="color:#B7C4BE;line-height:1.75;margin-bottom:16px" data-uk="На цій землі тисячоліттями перетиналися цивілізації. Єврейські штетли, польські шляхетські маєтки, козацькі укріплення, підземні монастирі й православні церкви стоять поряд як сторінки одного складного тексту." data-en="Civilizations have crossed this land for millennia. Jewish shtetls, Polish noble estates, Cossack fortifications, underground monasteries, and Orthodox churches stand side by side as pages of one complex text.">
+          На цій землі тисячоліттями перетиналися цивілізації. Єврейські штетли, польські шляхетські маєтки, козацькі укріплення, підземні монастирі й православні церкви стоять поряд як сторінки одного складного тексту.
+        </p>
+        <p style="color:#B7C4BE;line-height:1.75" data-uk="Саме тому маршрути по Поділлю завжди багаті на контекст — тут майже неможливо поверхнево розповісти про місце, яке ти бачиш. За кожним мурованим будинком — десятки людських поколінь." data-en="That is why routes through Podillia are always rich in context — it is nearly impossible to tell a shallow story about any place you see here. Behind every stone building lie dozens of human generations.">
+          Саме тому маршрути по Поділлю завжди багаті на контекст — тут майже неможливо поверхнево розповісти про місце, яке ти бачиш. За кожним мурованим будинком — десятки людських поколінь.
+        </p>
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+        <div style="border-radius:var(--radius-md);overflow:hidden;aspect-ratio:3/4">
+          <img src="https://picsum.photos/seed/culture-1/400/550" alt="Єврейська спадщина Поділля" loading="lazy" width="400" height="550" style="width:100%;height:100%;object-fit:cover">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:16px">
+          <div style="border-radius:var(--radius-md);overflow:hidden;flex:1">
+            <img src="https://picsum.photos/seed/culture-2/400/300" alt="Подільські садиби" loading="lazy" width="400" height="300" style="width:100%;height:100%;object-fit:cover">
+          </div>
+          <div style="border-radius:var(--radius-md);overflow:hidden;flex:1">
+            <img src="https://picsum.photos/seed/culture-3/400/300" alt="Козацькі укріплення" loading="lazy" width="400" height="300" style="width:100%;height:100%;object-fit:cover">
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+  @media (min-width:1024px) { .culture-grid { grid-template-columns: 1fr 1fr !important; } }
+</style>
+
+<!-- ═══ SEASONS ════════════════════════════════════════════════════════════════ -->
+<section class="bg-surface" aria-labelledby="seasons-title">
+  <div class="container">
+    <div class="section-header center">
+      <p class="section-eyebrow" data-uk="Коли їхати" data-en="When to visit">Коли їхати</p>
+      <h2 class="section-title" id="seasons-title" data-uk="Вінниччина в кожну пору року" data-en="Vinnychchyna in every season">Вінниччина в кожну пору року</h2>
+    </div>
+    <div class="grid-4">
+      <div style="background:var(--color-surface-alt);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:24px" class="reveal">
+        <div style="font-size:2rem;margin-bottom:12px">🌸</div>
+        <h3 style="font-size:1.15rem;margin-bottom:8px" data-uk="Весна" data-en="Spring">Весна</h3>
+        <p style="font-size:0.875rem;color:var(--color-text-soft);line-height:1.6" data-uk="Квітень–травень. Цвітуть парки садиб. Ідеально для прогулянок, фото та перших виїздів на природу." data-en="April–May. Estate parks bloom. Ideal for walks, photography, and the first outdoor trips.">
+          Квітень–травень. Цвітуть парки садиб. Ідеально для прогулянок, фото та перших виїздів на природу.
+        </p>
+      </div>
+      <div style="background:var(--color-surface-alt);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:24px" class="reveal" data-delay="80">
+        <div style="font-size:2rem;margin-bottom:12px">☀️</div>
+        <h3 style="font-size:1.15rem;margin-bottom:8px" data-uk="Літо" data-en="Summer">Літо</h3>
+        <p style="font-size:0.875rem;color:var(--color-text-soft);line-height:1.6" data-uk="Червень–серпень. Фонтан Roshen щовечора. Найактивніший сезон і найбільше туристів." data-en="June–August. Roshen Fountain every evening. The most active season with the most visitors.">
+          Червень–серпень. Фонтан Roshen щовечора. Найактивніший сезон і найбільше туристів.
+        </p>
+      </div>
+      <div style="background:var(--color-surface-alt);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:24px" class="reveal" data-delay="160">
+        <div style="font-size:2rem;margin-bottom:12px">🍂</div>
+        <h3 style="font-size:1.15rem;margin-bottom:8px" data-uk="Осінь" data-en="Autumn">Осінь</h3>
+        <p style="font-size:0.875rem;color:var(--color-text-soft);line-height:1.6" data-uk="Вересень–жовтень. Гастро-сезон. Вино, врожай, яскраве листя і затишні маршрути без натовпів." data-en="September–October. Gastro season. Wine, harvest, colorful foliage, and cozy routes without crowds.">
+          Вересень–жовтень. Гастро-сезон. Вино, врожай, яскраве листя і затишні маршрути без натовпів.
+        </p>
+      </div>
+      <div style="background:var(--color-surface-alt);border:1px solid var(--color-border);border-radius:var(--radius-md);padding:24px" class="reveal" data-delay="240">
+        <div style="font-size:2rem;margin-bottom:12px">❄️</div>
+        <h3 style="font-size:1.15rem;margin-bottom:8px" data-uk="Зима" data-en="Winter">Зима</h3>
+        <p style="font-size:0.875rem;color:var(--color-text-soft);line-height:1.6" data-uk="Грудень–лютий. Містична атмосфера, менше туристів, кращий час для глибоких культурних маршрутів." data-en="December–February. Mystical atmosphere, fewer tourists, the best time for deep cultural routes.">
+          Грудень–лютий. Містична атмосфера, менше туристів, кращий час для глибоких культурних маршрутів.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SUGGESTED ROUTES ══════════════════════════════════════════════════════ -->
+<section class="bg-surface-alt" aria-labelledby="suggested-title">
+  <div class="container">
+    <div class="section-header flex-between">
+      <div>
+        <p class="section-eyebrow" data-uk="З чого почати" data-en="Where to start">З чого почати</p>
+        <h2 class="section-title" id="suggested-title" data-uk="Рекомендовані маршрути" data-en="Suggested routes">Рекомендовані маршрути</h2>
+      </div>
+      <a href="excursions.html" class="view-all-link">
+        <span data-uk="Всі екскурсії" data-en="All excursions">Всі екскурсії</span>
+        <svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-arrow-right"/></svg>
+      </a>
+    </div>
+    <div class="grid-3">
+      <article class="tour-card reveal">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/vinnytsia-fountain/800/600" alt="Вечірня Вінниця" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge" data-uk="Хіт сезону" data-en="Season hit">Хіт сезону</span></div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Міська екскурсія" data-en="City excursion">Міська екскурсія</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Вечірня Вінниця та фонтан Roshen" data-en="Evening Vinnytsia and the Roshen Fountain">Вечірня Вінниця та фонтан Roshen</a></h3>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="tour-price-label" data-uk="від" data-en="from">від</span><span class="tour-price-value">690<span class="tour-price-currency"> грн</span></span></div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+      <article class="tour-card reveal" data-delay="120">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/kamenets-fortress/800/600" alt="Кам'янець" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge badge-warm" data-uk="WOW-локація" data-en="WOW location">WOW-локація</span></div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Одноденний виїзд" data-en="One-day trip">Одноденний виїзд</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Кам'янець-Подільська фортеця" data-en="Kamianets-Podilskyi Fortress">Кам'янець-Подільська фортеця</a></h3>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="tour-price-label" data-uk="від" data-en="from">від</span><span class="tour-price-value">1 650<span class="tour-price-currency"> грн</span></span></div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+      <article class="tour-card reveal" data-delay="240">
+        <a href="tour.html" class="tour-card-img" tabindex="-1">
+          <img src="https://picsum.photos/seed/podillia-estates/800/600" alt="Садиби Поділля" loading="lazy" width="800" height="600">
+          <div class="tour-card-badges"><span class="badge" data-uk="Фото-локації" data-en="Photo spots">Фото-локації</span></div>
+        </a>
+        <div class="tour-card-body">
+          <div class="tour-card-category" data-uk="Одноденний виїзд" data-en="One-day trip">Одноденний виїзд</div>
+          <h3 class="tour-card-title"><a href="tour.html" data-uk="Палаци й садиби Поділля" data-en="Palaces and estates of Podillia">Палаци й садиби Поділля</a></h3>
+          <div class="tour-card-footer">
+            <div class="tour-price"><span class="tour-price-label" data-uk="від" data-en="from">від</span><span class="tour-price-value">1 490<span class="tour-price-currency"> грн</span></span></div>
+            <a href="tour.html" class="btn btn-primary btn-sm" data-uk="Детальніше" data-en="View tour">Детальніше</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA ════════════════════════════════════════════════════════════════════ -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="promo-banner">
+      <div>
+        <h2 class="promo-banner-title" data-uk="Готові побачити Поділля?" data-en="Ready to see Podillia?">Готові побачити Поділля?</h2>
+        <p class="promo-banner-text" data-uk="Вибирайте маршрут і починайте планувати свою подорож." data-en="Choose a route and start planning your journey.">Вибирайте маршрут і починайте планувати свою подорож.</p>
+      </div>
+      <a href="excursions.html" class="btn btn-white btn-lg" style="flex-shrink:0" data-uk="Переглянути екскурсії" data-en="View excursions">Переглянути екскурсії</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ════════════════════════════════════════════════════════════════ -->
+<footer class="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">Відкрий Вінниччину</div>
+        <p class="footer-tagline" data-uk="Екскурсії, маршрути та приватні тури по Вінниці та Поділлю." data-en="Excursions, routes, and private tours around Vinnytsia and Podillia.">Екскурсії, маршрути та приватні тури по Вінниці та Поділлю.</p>
+        <div class="footer-contacts">
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-phone"/></svg><a href="tel:+380670000000">+380 67 000 00 00</a></div>
+          <div class="footer-contact-item"><svg width="16" height="16"><use href="assets/icons/sprite.svg#icon-mail"/></svg><a href="mailto:hello@discover-vinnychchyna.example">hello@discover-vinnychchyna.example</a></div>
+        </div>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Екскурсії" data-en="Excursions">Екскурсії</div>
+        <nav class="footer-links">
+          <a href="excursions.html" data-uk="Всі маршрути" data-en="All routes">Всі маршрути</a>
+          <a href="private-tours.html" data-uk="Приватні тури" data-en="Private tours">Приватні тури</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title" data-uk="Інформація" data-en="Information">Інформація</div>
+        <nav class="footer-links">
+          <a href="about-region.html" data-uk="Про регіон" data-en="About region">Про регіон</a>
+          <a href="faq.html">FAQ</a>
+          <a href="contacts.html" data-uk="Контакти" data-en="Contacts">Контакти</a>
+        </nav>
+      </div>
+      <div>
+        <div class="footer-col-title">UA / EN</div>
+        <div style="display:flex;gap:8px">
+          <button class="lang-btn" data-lang="uk" style="background:var(--color-primary);color:#fff;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">UA</button>
+          <button class="lang-btn" data-lang="en" style="background:rgba(255,255,255,0.1);color:#B7C4BE;padding:6px 14px;border-radius:999px;font-size:0.8rem;font-weight:700">EN</button>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2024 Відкрий Вінниччину.</p>
+      <nav class="footer-legal">
+        <a href="#" data-uk="Конфіденційність" data-en="Privacy">Конфіденційність</a>
+        <a href="#" data-uk="Умови" data-en="Terms">Умови</a>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/content.js"></script>
+<script src="assets/js/ui.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

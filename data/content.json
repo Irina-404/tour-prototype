@@ -1,0 +1,503 @@
+{
+  "site": {
+    "name": {
+      "uk": "Відкрий Вінниччину",
+      "en": "Discover Vinnychchyna"
+    },
+    "tagline": {
+      "uk": "Екскурсії, маршрути та приватні тури по Вінниці та Поділлю",
+      "en": "Excursions, routes, and private tours around Vinnytsia and Podillia"
+    },
+    "defaultLocale": "uk",
+    "locales": [
+      "uk",
+      "en"
+    ]
+  },
+  "navigation": {
+    "uk": [
+      {
+        "label": "Головна",
+        "href": "index.html"
+      },
+      {
+        "label": "Екскурсії",
+        "href": "excursions.html"
+      },
+      {
+        "label": "Приватні тури",
+        "href": "private-tours.html"
+      },
+      {
+        "label": "Про регіон",
+        "href": "about-region.html"
+      },
+      {
+        "label": "FAQ",
+        "href": "faq.html"
+      },
+      {
+        "label": "Контакти",
+        "href": "contacts.html"
+      }
+    ],
+    "en": [
+      {
+        "label": "Home",
+        "href": "index.html"
+      },
+      {
+        "label": "Excursions",
+        "href": "excursions.html"
+      },
+      {
+        "label": "Private tours",
+        "href": "private-tours.html"
+      },
+      {
+        "label": "About region",
+        "href": "about-region.html"
+      },
+      {
+        "label": "FAQ",
+        "href": "faq.html"
+      },
+      {
+        "label": "Contacts",
+        "href": "contacts.html"
+      }
+    ]
+  },
+  "home": {
+    "hero": {
+      "eyebrow": {
+        "uk": "Подорожі Поділлям",
+        "en": "Travel across Podillia"
+      },
+      "title": {
+        "uk": "Екскурсії по Вінниччині, які хочеться не просто побачити, а прожити",
+        "en": "Excursions across Vinnychchyna that you don’t just see — you actually experience"
+      },
+      "text": {
+        "uk": "Міські прогулянки, одноденні автобусні маршрути, гастрономічні враження та приватні тури з живими історіями, сильним візуалом і людським сервісом.",
+        "en": "City walks, one-day bus routes, gastro experiences, and private tours with vivid storytelling, strong visuals, and human service."
+      },
+      "primaryCta": {
+        "uk": "Переглянути екскурсії",
+        "en": "Explore excursions"
+      },
+      "secondaryCta": {
+        "uk": "Замовити приватний тур",
+        "en": "Request a private tour"
+      },
+      "stats": [
+        {
+          "uk": "25+ маршрутів",
+          "en": "25+ routes"
+        },
+        {
+          "uk": "2 мови супроводу",
+          "en": "2 tour languages"
+        },
+        {
+          "uk": "Малі групи й приватні формати",
+          "en": "Small groups and private formats"
+        }
+      ]
+    },
+    "categories": [
+      {
+        "slug": "city-walks",
+        "title": {
+          "uk": "Міські прогулянки",
+          "en": "City walks"
+        },
+        "text": {
+          "uk": "Архітектура, історії вулиць, єврейська спадщина, модерн і річкові панорами.",
+          "en": "Architecture, street stories, Jewish heritage, Art Nouveau, and river panoramas."
+        }
+      },
+      {
+        "slug": "day-trips",
+        "title": {
+          "uk": "Одноденні виїзди",
+          "en": "One-day trips"
+        },
+        "text": {
+          "uk": "Комфортні автобусні маршрути до палаців, садиб, парків і малих містечок.",
+          "en": "Comfortable bus routes to palaces, estates, parks, and small towns."
+        }
+      },
+      {
+        "slug": "gastro",
+        "title": {
+          "uk": "Гастро-маршрути",
+          "en": "Gastro routes"
+        },
+        "text": {
+          "uk": "Подільська кухня, локальні смаки, вино, фермерські продукти й атмосферні зупинки.",
+          "en": "Podillian cuisine, local flavors, wine, farm products, and atmospheric stops."
+        }
+      },
+      {
+        "slug": "private",
+        "title": {
+          "uk": "Приватні тури",
+          "en": "Private tours"
+        },
+        "text": {
+          "uk": "Для родини, друзів, іноземних гостей або команди — маршрут під ваш темп.",
+          "en": "For family, friends, foreign guests, or teams — a route tailored to your pace."
+        }
+      }
+    ],
+    "howItWorks": [
+      {
+        "uk": "Оберіть формат і маршрут",
+        "en": "Choose your format and route"
+      },
+      {
+        "uk": "Підберіть дату та кількість гостей",
+        "en": "Pick a date and number of guests"
+      },
+      {
+        "uk": "Отримайте підтвердження та план поїздки",
+        "en": "Receive confirmation and a trip plan"
+      }
+    ]
+  },
+  "featuredTours": [
+    {
+      "id": "roshen-fountain-evening",
+      "title": {
+        "uk": "Вечірня Вінниця та фонтан Roshen",
+        "en": "Evening Vinnytsia and the Roshen Fountain"
+      },
+      "category": {
+        "uk": "Міська екскурсія",
+        "en": "City excursion"
+      },
+      "duration": {
+        "uk": "3 години",
+        "en": "3 hours"
+      },
+      "format": {
+        "uk": "Пішки + автобус",
+        "en": "Walk + bus"
+      },
+      "language": {
+        "uk": "Українська / English",
+        "en": "Ukrainian / English"
+      },
+      "priceFrom": 690,
+      "currency": "UAH",
+      "image": "https://picsum.photos/seed/vinnytsia-fountain/1200/900",
+      "excerpt": {
+        "uk": "Архітектура центру, історії міста та фінал біля світломузичного фонтану на Південному Бузі.",
+        "en": "City-center architecture, local stories, and a finale by the music fountain on the Southern Bug."
+      },
+      "badges": {
+        "uk": [
+          "Хіт сезону",
+          "Малі групи"
+        ],
+        "en": [
+          "Season favorite",
+          "Small groups"
+        ]
+      }
+    },
+    {
+      "id": "podillia-estates",
+      "title": {
+        "uk": "Палаци й садиби Поділля",
+        "en": "Palaces and estates of Podillia"
+      },
+      "category": {
+        "uk": "Одноденний виїзд",
+        "en": "One-day trip"
+      },
+      "duration": {
+        "uk": "9 годин",
+        "en": "9 hours"
+      },
+      "format": {
+        "uk": "Автобус",
+        "en": "Bus"
+      },
+      "language": {
+        "uk": "Українська / English",
+        "en": "Ukrainian / English"
+      },
+      "priceFrom": 1490,
+      "currency": "UAH",
+      "image": "https://picsum.photos/seed/podillia-estates/1200/900",
+      "excerpt": {
+        "uk": "Маршрут для тих, хто любить історію, архітектуру, парки та неспішні атмосферні зупинки.",
+        "en": "A route for travelers who enjoy history, architecture, parks, and atmospheric stops."
+      },
+      "badges": {
+        "uk": [
+          "Комфортний маршрут",
+          "Фото-локації"
+        ],
+        "en": [
+          "Comfort route",
+          "Photo spots"
+        ]
+      }
+    },
+    {
+      "id": "podillian-tastes",
+      "title": {
+        "uk": "Смаки Поділля: гастро-день",
+        "en": "Taste of Podillia: a gastro day"
+      },
+      "category": {
+        "uk": "Гастро-тур",
+        "en": "Gastro tour"
+      },
+      "duration": {
+        "uk": "6 годин",
+        "en": "6 hours"
+      },
+      "format": {
+        "uk": "Авто / мінігрупа",
+        "en": "Car / small group"
+      },
+      "language": {
+        "uk": "Українська / English",
+        "en": "Ukrainian / English"
+      },
+      "priceFrom": 1850,
+      "currency": "UAH",
+      "image": "https://picsum.photos/seed/podillian-food/1200/900",
+      "excerpt": {
+        "uk": "Локальні продукти, фермерські історії, дегустації та красивий ритм без поспіху.",
+        "en": "Local produce, farm stories, tastings, and a beautiful slow-paced day."
+      },
+      "badges": {
+        "uk": [
+          "Дегустації",
+          "Приватні групи"
+        ],
+        "en": [
+          "Tastings",
+          "Private groups"
+        ]
+      }
+    }
+  ],
+  "tourPage": {
+    "id": "roshen-fountain-evening",
+    "title": {
+      "uk": "Вечірня Вінниця та фонтан Roshen",
+      "en": "Evening Vinnytsia and the Roshen Fountain"
+    },
+    "subtitle": {
+      "uk": "Найкращий формат для першого знайомства з містом: історії, архітектура, Південний Буг і світлове шоу.",
+      "en": "The best format for a first encounter with the city: stories, architecture, the Southern Bug, and a light show."
+    },
+    "priceFrom": 690,
+    "duration": {
+      "uk": "3 години",
+      "en": "3 hours"
+    },
+    "format": {
+      "uk": "Пішки + автобус",
+      "en": "Walk + bus"
+    },
+    "groupSize": {
+      "uk": "до 18 гостей",
+      "en": "up to 18 guests"
+    },
+    "meetingPoint": {
+      "uk": "Центр Вінниці",
+      "en": "Vinnytsia city center"
+    },
+    "languages": {
+      "uk": "Українська / English",
+      "en": "Ukrainian / English"
+    },
+    "heroImage": "https://picsum.photos/seed/roshen-main/1400/1000",
+    "gallery": [
+      "https://picsum.photos/seed/roshen-1/1200/900",
+      "https://picsum.photos/seed/roshen-2/1200/900",
+      "https://picsum.photos/seed/roshen-3/1200/900"
+    ],
+    "badges": {
+      "uk": [
+        "Найпопулярніша",
+        "Ідеально для першого візиту"
+      ],
+      "en": [
+        "Most popular",
+        "Perfect for a first visit"
+      ]
+    },
+    "intro": {
+      "uk": "Ця екскурсія поєднує легку міську прогулянку, зрозумілий історичний контекст і красивий фінал біля фонтану Roshen. Вона створена для тих, хто хоче за один вечір відчути настрій Вінниці, побачити ключові точки центру та завершити маршрут сильним емоційним акцентом.",
+      "en": "This excursion combines an easy city walk, clear historical context, and a memorable finale by the Roshen Fountain. It is designed for travelers who want to feel Vinnytsia in a single evening, see the key points of the center, and finish with a strong emotional moment."
+    },
+    "itinerary": {
+      "uk": [
+        {
+          "time": "17:30",
+          "title": "Зустріч у центрі міста",
+          "text": "Коротке знайомство, вступ до історії Вінниці та ритму маршруту."
+        },
+        {
+          "time": "18:00",
+          "title": "Історичний центр",
+          "text": "Прогулянка знаковими вулицями, архітектурні акценти, міські легенди."
+        },
+        {
+          "time": "19:00",
+          "title": "Південний Буг і набережна",
+          "text": "Панорами, фото-паузи та історії про місто і річку."
+        },
+        {
+          "time": "20:00",
+          "title": "Фонтан Roshen",
+          "text": "Вільний час перед шоу та фінальний емоційний блок екскурсії."
+        }
+      ],
+      "en": [
+        {
+          "time": "17:30",
+          "title": "Meet-up in the city center",
+          "text": "A short welcome, a quick introduction to Vinnytsia, and route overview."
+        },
+        {
+          "time": "18:00",
+          "title": "Historic center",
+          "text": "Walk through landmark streets, architecture highlights, and city legends."
+        },
+        {
+          "time": "19:00",
+          "title": "Southern Bug and embankment",
+          "text": "Panoramic views, photo pauses, and stories about the city and the river."
+        },
+        {
+          "time": "20:00",
+          "title": "Roshen Fountain",
+          "text": "Free time before the show and the emotional finale of the excursion."
+        }
+      ]
+    },
+    "includes": {
+      "uk": [
+        "Супровід гіда",
+        "Продуманий маршрут",
+        "Рекомендації для вечері після екскурсії",
+        "Лист з деталями після бронювання"
+      ],
+      "en": [
+        "Professional guide",
+        "Curated route",
+        "Dinner recommendations after the tour",
+        "Post-booking detail email"
+      ]
+    },
+    "excludes": {
+      "uk": [
+        "Особисті витрати",
+        "Трансфер до точки старту",
+        "Індивідуальні навушники/радіогід"
+      ],
+      "en": [
+        "Personal expenses",
+        "Transfer to the meeting point",
+        "Personal headsets / radio-guide"
+      ]
+    }
+  },
+  "guide": {
+    "name": {
+      "uk": "Олена К.",
+      "en": "Olena K."
+    },
+    "role": {
+      "uk": "Гідеса та дослідниця міських історій",
+      "en": "Guide and researcher of urban stories"
+    },
+    "bio": {
+      "uk": "Працює з культурними маршрутами по Поділлю, любить поєднувати архітектурні деталі з живими людськими історіями. У подачі — без пафосу, але з відчуттям місця.",
+      "en": "Works with cultural routes across Podillia and combines architectural details with vivid human stories. The tone is intelligent, warm, and never overdramatic."
+    }
+  },
+  "reviews": [
+    {
+      "name": "Марія, Львів",
+      "text": {
+        "uk": "Дуже гарний баланс між фактами й атмосферою. Не перевантажено, але після екскурсії реально відчуваєш місто.",
+        "en": "A very good balance between facts and atmosphere. Not overloaded, yet after the tour you genuinely feel the city."
+      }
+    },
+    {
+      "name": "James, London",
+      "text": {
+        "uk": "Було комфортно навіть для іноземних гостей. Маршрут логічний, темп приємний, фінал біля фонтану справді працює.",
+        "en": "It was comfortable even for foreign guests. The route is logical, the pace is pleasant, and the fountain finale really works."
+      }
+    },
+    {
+      "name": "Ірина, Київ",
+      "text": {
+        "uk": "Сайт я б відкрила й вдруге: виглядає спокійно, без метушні, а сама екскурсія звучить переконливо.",
+        "en": "I would open this site again: it feels calm, without noise, and the excursion itself sounds convincing."
+      }
+    }
+  ],
+  "faq": [
+    {
+      "q": {
+        "uk": "Чи можна приєднатися з дитиною?",
+        "en": "Can I join with a child?"
+      },
+      "a": {
+        "uk": "Так, але ми рекомендуємо цю екскурсію для дітей від 8 років, яким вже цікаві міські історії та вечірній формат.",
+        "en": "Yes. We usually recommend this excursion for children aged 8+ who can enjoy city stories and an evening format."
+      }
+    },
+    {
+      "q": {
+        "uk": "Що буде у випадку дощу?",
+        "en": "What happens in case of rain?"
+      },
+      "a": {
+        "uk": "Легка негода не заважає маршруту. У разі сильного дощу ми запропонуємо перенесення або альтернативний формат.",
+        "en": "Light rain does not normally affect the route. In case of heavy rain, we offer rescheduling or an alternative format."
+      }
+    },
+    {
+      "q": {
+        "uk": "Чи можна замовити тур англійською?",
+        "en": "Can I request the tour in English?"
+      },
+      "a": {
+        "uk": "Так, для більшості маршрутів доступний супровід англійською мовою за попереднім запитом.",
+        "en": "Yes. Most routes can be guided in English on prior request."
+      }
+    },
+    {
+      "q": {
+        "uk": "Які умови скасування?",
+        "en": "What is the cancellation policy?"
+      },
+      "a": {
+        "uk": "Безкоштовне скасування можливе за 48 годин до початку. Для приватних турів умови можуть відрізнятися.",
+        "en": "Free cancellation is available up to 48 hours before the start. Private tours may have a different policy."
+      }
+    }
+  ],
+  "contacts": {
+    "phone": "+380 67 000 00 00",
+    "email": "hello@discover-vinnychchyna.example",
+    "telegram": "@discovervinnytsia",
+    "address": {
+      "uk": "Вінниця, Україна",
+      "en": "Vinnytsia, Ukraine"
+    }
+  }
+}
